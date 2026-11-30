@@ -2,7 +2,7 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-export default defineConfig(({ command }) => ({
-  base: command === "build" ? "/Manu_portfolio/" : "/",
+export default defineConfig(({ mode }) => ({
+  base: mode === "development" ? "/" : "/Manu_portfolio/",
   plugins: [react(), tailwindcss()],
 }));
